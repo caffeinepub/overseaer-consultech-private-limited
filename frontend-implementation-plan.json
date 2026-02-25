@@ -1,0 +1,42 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix Profile Setup Form — Variant Shows No Data",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Fix the ProfileSetup modal form so that all input fields (name, email, phone) correctly display the values typed by the user in real time and do not appear empty or uncontrolled when the form variant is rendered.",
+      "acceptanceCriteria": [
+        "When the ProfileSetup modal opens, all input fields are visible and editable.",
+        "As the user types in any field (name, email, phone), the typed value is immediately reflected in the input — the field does not remain blank.",
+        "Submitting the form with valid data successfully calls the backend saveCallerUserProfile mutation and closes the modal.",
+        "If any required field is empty, a validation error is shown and submission is blocked.",
+        "After a successful save, the currentUserProfile React Query cache is invalidated so the app reflects the new profile data."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProfileSetup.tsx",
+          "operation": "modify",
+          "description": "Fix controlled input wiring for the name, email, and phone fields. Ensure each Input component has both a value prop bound to the corresponding React state variable (formData.name, formData.email, formData.phone) and an onChange handler that updates the formData state object. Verify that all three fields are properly controlled and that typing in any field immediately updates the visible input value. Add validation to block submission when required fields are empty and display appropriate error messages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Audit the ProfileSetup component's controlled-input wiring: ensure each input's value prop is bound to its corresponding React state variable and its onChange handler correctly updates that state. Fix any missing or incorrectly wired value/onChange pairs.",
+      "acceptanceCriteria": [
+        "Each input in ProfileSetup has a value prop tied to a React state variable.",
+        "Each input has an onChange handler that updates the corresponding state variable.",
+        "No input is uncontrolled (i.e., no input is missing both value and defaultValue bindings).",
+        "Form state resets cleanly when the modal is closed and reopened."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProfileSetup.tsx",
+          "operation": "modify",
+          "description": "Audit and fix all Input components to ensure they follow the controlled component pattern. Verify that each Input has a value={formData.fieldName} prop and an onChange={(e) => setFormData({...formData, fieldName: e.target.value})} handler. Ensure that the formData state is properly initialized and reset when the modal closes. Remove any uncontrolled input patterns (missing value props or incorrect onChange handlers) so that all inputs display their state values in real time."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T13:20:52.460Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Fix the ProfileSetup modal form so that all input fields (name, email, phone) correctly display the values typed by the user in real time and do not appear empty or uncontrolled when the form variant is rendered.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ProfileSetup.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ProfileSetup.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Audit the ProfileSetup component's controlled-input wiring: ensure each input's value prop is bound to its corresponding React state variable and its onChange handler correctly updates that state. Fix any missing or incorrectly wired value/onChange pairs.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ProfileSetup.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ProfileSetup.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/ProfileSetup.tsx",
+    "frontend/src/components/Register.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

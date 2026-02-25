@@ -1,0 +1,57 @@
+{
+  "kind": "build_request",
+  "title": "Fix Profile Setup Form — Variant Shows No Data",
+  "projectName": "Oversear Consultech",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Fix the ProfileSetup modal form so that all input fields (name, email, phone) correctly display the values typed by the user in real time and do not appear empty or uncontrolled when the form variant is rendered.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Complete Your Profile Welcome to Oversear Consultech! Please set up your profile to continue. ye show hora details fill out kra hu but wo variant no data btara h"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the ProfileSetup modal opens, all input fields are visible and editable.",
+        "As the user types in any field (name, email, phone), the typed value is immediately reflected in the input — the field does not remain blank.",
+        "Submitting the form with valid data successfully calls the backend saveCallerUserProfile mutation and closes the modal.",
+        "If any required field is empty, a validation error is shown and submission is blocked.",
+        "After a successful save, the currentUserProfile React Query cache is invalidated so the app reflects the new profile data."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Audit the ProfileSetup component's controlled-input wiring: ensure each input's value prop is bound to its corresponding React state variable and its onChange handler correctly updates that state. Fix any missing or incorrectly wired value/onChange pairs.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each input in ProfileSetup has a value prop tied to a React state variable.",
+        "Each input has an onChange handler that updates the corresponding state variable.",
+        "No input is uncontrolled (i.e., no input is missing both value and defaultValue bindings).",
+        "Form state resets cleanly when the modal is closed and reopened."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any file under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui.",
+    "Do not alter backend data models or endpoints — only fix the frontend form binding."
+  ],
+  "nonGoals": [
+    "Adding new profile fields beyond name, email, and phone.",
+    "Changing the visual design or layout of the ProfileSetup modal.",
+    "Any changes to the backend actor or migration logic."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

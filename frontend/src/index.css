@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Navy primary palette */
+    --primary: 0.22 0.07 245;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.18 0.05 245;
+    --secondary-foreground: 0.98 0 0;
+
+    /* Gold accent */
+    --accent: 0.72 0.16 75;
+    --accent-foreground: 0.12 0 0;
+
+    --background: 0.97 0.005 240;
+    --foreground: 0.15 0.02 240;
+
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 240;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 240;
+
+    --muted: 0.94 0.01 240;
+    --muted-foreground: 0.50 0.02 240;
+
+    --border: 0.88 0.01 240;
+    --input: 0.88 0.01 240;
+    --ring: 0.22 0.07 245;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --success: 0.55 0.15 145;
+    --success-foreground: 0.98 0 0;
+
+    --chart-1: 0.22 0.07 245;
+    --chart-2: 0.72 0.16 75;
+    --chart-3: 0.55 0.15 145;
+    --chart-4: 0.60 0.10 180;
+    --chart-5: 0.70 0.12 120;
+
+    /* Corporate Navy/Gold tokens */
+    --navy-950: 0.12 0.07 248;
+    --navy-900: 0.16 0.07 247;
+    --navy-800: 0.20 0.07 246;
+    --navy-700: 0.26 0.07 245;
+    --navy-600: 0.32 0.06 244;
+    --navy-500: 0.42 0.05 243;
+    --navy-400: 0.55 0.04 242;
+    --navy-300: 0.68 0.03 241;
+    --navy-200: 0.82 0.02 240;
+    --navy-100: 0.92 0.01 240;
+    --navy-50: 0.96 0.005 240;
+
+    --gold-600: 0.60 0.16 72;
+    --gold-500: 0.72 0.16 75;
+    --gold-400: 0.80 0.14 78;
+    --gold-300: 0.87 0.12 80;
+    --gold-100: 0.95 0.06 82;
+
+    /* Legacy corporate tokens */
+    --corporate-navy: 0.20 0.07 245;
+    --corporate-navy-light: 0.28 0.06 245;
+    --corporate-gold: 0.72 0.16 75;
+    --corporate-gold-dark: 0.62 0.16 75;
+  }
+
+  .dark {
+    --background: 0.12 0.02 240;
+    --foreground: 0.95 0.01 240;
+
+    --primary: 0.40 0.08 245;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.20 0.04 245;
+    --secondary-foreground: 0.95 0 0;
+
+    --accent: 0.72 0.16 75;
+    --accent-foreground: 0.12 0 0;
+
+    --card: 0.18 0.02 240;
+    --card-foreground: 0.95 0.01 240;
+
+    --popover: 0.18 0.02 240;
+    --popover-foreground: 0.95 0.01 240;
+
+    --muted: 0.25 0.02 240;
+    --muted-foreground: 0.65 0.02 240;
+
+    --border: 0.28 0.02 240;
+    --input: 0.28 0.02 240;
+    --ring: 0.40 0.08 245;
+
+    --destructive: 0.60 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --success: 0.60 0.15 145;
+    --success-foreground: 0.98 0 0;
+
+    --corporate-navy: 0.18 0.07 245;
+    --corporate-navy-light: 0.26 0.06 245;
+    --corporate-gold: 0.72 0.16 75;
+    --corporate-gold-dark: 0.62 0.16 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

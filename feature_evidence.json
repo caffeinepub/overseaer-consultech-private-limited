@@ -1,0 +1,47 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-fix-the-profilesetup-modal-form-so-that-all-input-fields-name-email-phone-correctly-display-the-values-typed-by-the-user-in-real-time-and-do-not-appear-empty-or-uncontrolled-when-the-form-variant-is-rendered",
+      "featureTitle": "Fix the ProfileSetup modal form so that all input fields (name, email, phone) correctly display the values typed by the user in real time and do not appear empty or uncontrolled when the form variant is rendered.",
+      "files": [
+        "frontend/src/components/ProfileSetup.tsx"
+      ],
+      "components": [
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-audit-the-profilesetup-component-s-controlled-input-wiring-ensure-each-input-s-value-prop-is-bound-to-its-corresponding-react-state-variable-and-its-onchange-handler-correctly-updates-that-state-fix-any-missing-or-incorrectly-wired-value-onchange-pairs",
+      "featureTitle": "Audit the ProfileSetup component's controlled-input wiring: ensure each input's value prop is bound to its corresponding React state variable and its onChange handler correctly updates that state. Fix any missing or incorrectly wired value/onChange pairs.",
+      "files": [
+        "frontend/src/components/ProfileSetup.tsx"
+      ],
+      "components": [
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

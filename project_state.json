@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Project for Oversear Consultech app with login, truck details, certificate download, and profile setup features.",
+  "architectural_notes": [],
+  "known_issues": [
+    "Profile setup form variant shows no data when filling out profile details"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-fix-the-profilesetup-modal-form-so-that-all-input-fields-name-email-phone-correctly-display-the-values-typed-by-the-user-in-real-time-and-do-not-appear-empty-or-uncontrolled-when-the-form-variant-is-rendered",
+      "title": "Fix the ProfileSetup modal form so that all input fields (name, email, phone) correctly display the values typed by the user in real time and do not appear empty or uncontrolled when the form variant is rendered.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-audit-the-profilesetup-component-s-controlled-input-wiring-ensure-each-input-s-value-prop-is-bound-to-its-corresponding-react-state-variable-and-its-onchange-handler-correctly-updates-that-state-fix-any-missing-or-incorrectly-wired-value-onchange-pairs",
+      "title": "Audit the ProfileSetup component's controlled-input wiring: ensure each input's value prop is bound to its corresponding React state variable and its onChange handler correctly updates that state. Fix any missing or incorrectly wired value/onChange pairs.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Fix 'Complete Your Profile' form variant not showing/saving data correctly",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Oversear Consultech",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
